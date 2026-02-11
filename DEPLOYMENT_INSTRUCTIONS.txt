@@ -1,0 +1,43 @@
+🚀 ASHMUR BUDGET - DEPLOYMENT GUIDE
+
+For this project, Netlify is the most suitable platform as it offers the best support for static PWA applications like this one.
+
+========================================================================
+OPTION 1: NETLIFY (Recommended - Easiest & Fastest)
+========================================================================
+
+1. BUILD YOUR PROJECT:
+   Run 'npm run build' in your terminal. This creates a 'dist' folder.
+
+2. DRAG & DROP FOLDER:
+   - Go to https://app.netlify.com/drop
+   - Drag the 'dist' folder from your project into the browser.
+   - Wait 10 seconds. Your site is LIVE!
+
+3. CONFIGURE (Optional but Recommended):
+   - Go to Site Configuration -> Build & Deploy.
+   - Ensure the "Base directory" is empty and "Publish directory" is set to "dist".
+
+========================================================================
+OPTION 2: RENDER
+========================================================================
+
+1. CONNECT GITHUB:
+   Push your project to a GitHub repository.
+
+2. CREATE NEW STATIC SITE:
+   - Sign in to https://dashboard.render.com
+   - Click "New" -> "Static Site".
+   - Connect your GitHub repo.
+
+3. SETTINGS:
+   - Build Command: npm run build
+   - Publish Directory: dist
+
+========================================================================
+PWA NOTES:
+Both platforms will automatically serve your Service Worker (sw.js), making
+your app installable on mobile and desktop instantly.
+
+Deployment is complete once the 'dist' folder is uploaded!
+========================================================================

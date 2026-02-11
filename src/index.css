@@ -1,0 +1,18 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&display=swap');
+@config "../tailwind.config.js";
+
+@theme {
+  --breakpoint-xs: 380px;
+}
+
+@layer base {
+  body {
+    @apply bg-brand-bg-light text-brand-text-light dark:bg-brand-bg-dark dark:text-brand-text-dark font-sans transition-colors duration-200 antialiased;
+    font-feature-settings: "cv02", "cv03", "cv04", "cv11";
+  }
+}
+
+::-webkit-scrollbar {
+  width: 0px;
+}
