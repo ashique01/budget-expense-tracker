@@ -1,73 +1,65 @@
-# React + TypeScript + Vite
+# 💎 Ashmur Budget
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Ashmur Budget** is a premium, private, and intelligent weekly budget tracker designed for a hassle-free financial life. Built with a focus on privacy and calm design, it helps you master your money without the complexity of traditional banking apps.
 
-Currently, two official plugins are available:
+![Ashmur Dashboard](public/mask-icon.svg)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+## ✨ Features
 
-## React Compiler
+- **🧠 Intelligent Planning**: Automatic **50/30/20 Rule** allocation (Needs, Wants, Savings) calculated instantly from your weekly income.
+- **🛡️ Privacy First**: 100% offline. All your financial data is stored locally in your browser using IndexedDB. No cloud, no tracking, no accounts required.
+- **⚡ Daily Safe-to-Spend**: A dynamic widget that tells you exactly how much you can spend *today* to stay on track for the week.
+- **📉 Spending Velocity**: Real-time insights into your spending speed compared to your weekly average.
+- **📂 Monthly Archiving**: One-click CSV export for the previous month's data to keep your long-term records organized.
+- **📱 PWA Ready**: Install it on your phone or desktop for a native-app experience, with full offline support.
+- **💎 Premium UI**: A lush, glassmorphic interface with fluid typography and smooth motion animations.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 Getting Started
 
-## Expanding the ESLint configuration
+### Prerequisites
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+- [Node.js](https://nodejs.org/) (v18 or higher)
+- [npm](https://www.npmjs.com/) or [yarn](https://yarnpkg.com/)
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+### Installation
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/yourusername/ashmur-budget.git
+   cd ashmur-budget
+   ```
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+2. Install dependencies:
+   ```bash
+   npm install
+   ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+### Deployment
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+To deploy to Netlify or Render:
+
+1. Run `npm run build`.
+2. Upload the `dist` folder to your provider of choice.
+3. For more details, see [DEPLOYMENT_INSTRUCTIONS.txt](DEPLOYMENT_INSTRUCTIONS.txt).
+
+## 🛠️ Built With
+
+- **React + TypeScript**
+- **Vite** (Build tool)
+- **Tailwind CSS** (Styling)
+- **Dexie.js** (IndexedDB wrapper)
+- **Framer Motion** (Animations)
+- **Recharts** (Data Visualization)
+- **Lucide React** (Icons)
+
+## 📄 License
+
+This project is open-source. Feel free to use and modify it as you see fit.
+
+---
+*Built with ❤️ for a calmer financial future.*

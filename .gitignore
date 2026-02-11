@@ -22,3 +22,7 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+# Internal Documentation
+system-instruction.md
+.agent/
+brand-guidelines.md
